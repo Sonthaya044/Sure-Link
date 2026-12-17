@@ -56,7 +56,7 @@ def init_db():
             conn.execute('ALTER TABLE url_cache ADD COLUMN scan_count INTEGER DEFAULT 1')
         conn.commit()
     except Exception as e:
-        logging.error(f"❌ ไม่สามารถเริ่มต้น Database: {e}")
+        logging.error(f"❌ ไม่สามารถเริ่มต้น Database: {e}") 
     finally:
         if 'conn' in locals(): conn.close()
 

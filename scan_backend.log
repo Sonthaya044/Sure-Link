@@ -3347,3 +3347,33 @@
 2026-09-19 17:29:53,607 - 127.0.0.1 - - [19/Sep/2026 17:29:53] "[36mGET /static/js/common.js HTTP/1.1[0m" 304 -
 2026-09-19 17:29:53,608 - 127.0.0.1 - - [19/Sep/2026 17:29:53] "[36mGET /static/js/home.js HTTP/1.1[0m" 304 -
 2026-09-19 17:29:55,097 - 127.0.0.1 - - [19/Sep/2026 17:29:55] "GET /analytics HTTP/1.1" 200 -
+2026-09-30 13:57:21,291 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-09-30 13:57:21,291 - [33mPress CTRL+C to quit[0m
+2026-09-30 13:57:21,293 -  * Restarting with stat
+2026-09-30 13:57:21,802 -  * Debugger is active!
+2026-09-30 13:57:21,806 -  * Debugger PIN: 492-072-005
+2026-09-30 13:57:24,310 - 127.0.0.1 - - [30/Sep/2026 13:57:24] "GET / HTTP/1.1" 200 -
+2026-09-30 13:57:24,801 - 127.0.0.1 - - [30/Sep/2026 13:57:24] "GET /static/js/common.js HTTP/1.1" 200 -
+2026-09-30 13:57:24,821 - 127.0.0.1 - - [30/Sep/2026 13:57:24] "GET /static/js/home.js HTTP/1.1" 200 -
+2026-09-30 13:57:27,391 - 127.0.0.1 - - [30/Sep/2026 13:57:27] "GET /analytics HTTP/1.1" 200 -
+2026-09-30 13:57:28,142 - 127.0.0.1 - - [30/Sep/2026 13:57:28] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-09-30 14:01:32,945 - Scan configuration error: VirusTotal API key ไม่ถูกต้องหรือไม่มีสิทธิ์ใช้งาน
+2026-09-30 14:01:32,950 - 127.0.0.1 - - [30/Sep/2026 14:01:32] "POST /scan HTTP/1.1" 200 -
+2026-09-30 14:01:32,982 - 127.0.0.1 - - [30/Sep/2026 14:01:32] "[36mGET /static/js/common.js HTTP/1.1[0m" 304 -
+2026-09-30 14:01:32,983 - 127.0.0.1 - - [30/Sep/2026 14:01:32] "[36mGET /static/js/home.js HTTP/1.1[0m" 304 -
+2026-09-30 14:01:34,189 - 127.0.0.1 - - [30/Sep/2026 14:01:34] "GET /analytics HTTP/1.1" 200 -
+2026-09-30 14:01:40,526 - 127.0.0.1 - - [30/Sep/2026 14:01:40] "POST /scan HTTP/1.1" 200 -
+2026-09-30 14:01:40,544 - 127.0.0.1 - - [30/Sep/2026 14:01:40] "[36mGET /static/js/common.js HTTP/1.1[0m" 304 -
+2026-09-30 14:01:40,571 - 127.0.0.1 - - [30/Sep/2026 14:01:40] "GET /static/js/dashboard.js HTTP/1.1" 200 -
+2026-10-09 16:17:08,426 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-10-09 16:17:08,427 - [33mPress CTRL+C to quit[0m
+2026-10-09 16:17:08,428 -  * Restarting with stat
+2026-10-09 16:17:08,827 -  * Debugger is active!
+2026-10-09 16:17:08,831 -  * Debugger PIN: 492-072-005
+2026-10-09 16:17:21,577 - 127.0.0.1 - - [09/Oct/2026 16:17:21] "GET / HTTP/1.1" 200 -
+2026-10-09 16:17:21,729 - 127.0.0.1 - - [09/Oct/2026 16:17:21] "GET /static/js/common.js HTTP/1.1" 200 -
+2026-10-09 16:17:21,731 - 127.0.0.1 - - [09/Oct/2026 16:17:21] "GET /static/js/home.js HTTP/1.1" 200 -
+2026-10-09 16:17:22,491 - 127.0.0.1 - - [09/Oct/2026 16:17:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-10-09 16:17:24,843 - 127.0.0.1 - - [09/Oct/2026 16:17:24] "GET /analytics HTTP/1.1" 200 -
